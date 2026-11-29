@@ -4,16 +4,10 @@ public:
         int shinyu = 0;
         int okay = 0;
         for(char c : s){
-            if(c == '('){
-                okay++;
-            }
+            if(c == '(') okay++;
             else{
-                if(okay == 0){
-                    shinyu++;
-                }
-                else{
-                    okay--;
-                }
+                if(okay == 0) shinyu++;
+                else okay--;
             }
         }
 
