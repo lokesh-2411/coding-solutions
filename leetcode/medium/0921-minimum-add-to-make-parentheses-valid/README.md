@@ -18,6 +18,8 @@ Return  *the minimum number of moves required to make* `s` *valid*.
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -45,8 +47,8 @@ Output: 3
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8.2 MB (beats 99.83%)  
-**Submitted:** 2026-10-06T16:14:56.211Z  
+**Memory:** 8.3 MB (beats 76.98%)  
+**Submitted:** 2026-11-29T17:50:38.684Z  
 
 ```cpp
 class Solution {
@@ -55,16 +57,10 @@ public:
         int shinyu = 0;
         int okay = 0;
         for(char c : s){
-            if(c == '('){
-                okay++;
-            }
+            if(c == '(') okay++;
             else{
-                if(okay == 0){
-                    shinyu++;
-                }
-                else{
-                    okay--;
-                }
+                if(okay == 0) shinyu++;
+                else okay--;
             }
         }
 
