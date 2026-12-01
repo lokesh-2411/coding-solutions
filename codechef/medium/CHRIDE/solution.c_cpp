@@ -1,0 +1,12 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+	int X, P, M;
+	cin >> X >> P >> M;
+	
+	int Rides = M / P;
+	cout << (Rides >= X ? "YES" : "NO") << "\n";
+
+}
