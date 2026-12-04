@@ -61,8 +61,8 @@ Therefore, no valid index exists, so the answer is -1.
 
 **Language:** C++  
 **Runtime:** 1 ms (beats 27.38%)  
-**Memory:** 8.8 MB (beats 55.37%)  
-**Submitted:** 2026-12-04T16:49:44.217Z  
+**Memory:** 8.9 MB (beats 26.47%)  
+**Submitted:** 2026-12-04T16:50:58.097Z  
 
 ```cpp
 class Solution {
