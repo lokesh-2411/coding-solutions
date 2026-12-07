@@ -10,6 +10,8 @@ You must do it in place.
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -46,9 +48,9 @@ Output: [[0,0,0,0],[0,4,5,0],[0,3,1,0]]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 51 ms (beats 5.46%)  
-**Memory:** 22 MB (beats 5.19%)  
-**Submitted:** 2026-10-03T08:15:06.284Z  
+**Runtime:** 49 ms (beats 5.01%)  
+**Memory:** 22.2 MB (beats 6.50%)  
+**Submitted:** 2026-12-07T15:54:29.021Z  
 
 ```cpp
 class Solution {
